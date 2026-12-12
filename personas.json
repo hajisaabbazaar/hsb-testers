@@ -210,7 +210,7 @@
     "id": "arjun",
     "platform": "web",
     "profile": "Student, 20, impatient, taps the first thing that looks clickable, increased contrast on.",
-    "goal": "Reach the main action of the site as fast as possible and report what slows him down.",
+    "goal": "FULL LOOP TEST of Haji Saab Bazaar, every part in order, report every blocker and slow screen: 1) Home: scroll fully, open a category, open Featured Shops. 2) Search for shoes, open a product, check photos, price, delivery fee. 3) Add to cart, open cart, change quantity, go to checkout and place a Cash on Delivery guest order with a test name, address and phone. 4) Sign up with the test email pattern, open Profile. 5) Create a shop, then add a product with a photo. 6) Post an ad using the category chooser. 7) Open Jobs, Services, Food and Influencers from Profile. 8) Open Privacy and Terms pages. Finish as many steps as possible; a blocked step is a finding, note it and continue with the next step.",
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
