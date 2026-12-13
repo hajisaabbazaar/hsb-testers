@@ -183,7 +183,7 @@
     "id": "tom",
     "platform": "web",
     "profile": "Plumber, 46, checks websites on an old small iPhone between jobs, has little time.",
-    "goal": "Find out what the site offers and how to get in touch, in under two minutes.",
+    "goal": "SELLER LOOP ONLY: Sign up with the test email pattern, open Profile, create a shop, add a product with a photo, then Post an ad using the category chooser (Clothing). Report every blocker and slow screen. Judge as a complete beginner Pakistani user, first time ever; report everything that feels wrong or confusing, even small things.",
     "locale": "en-GB",
     "geo": [51.5072, -0.1276],
     "device": {"name": "iPhone SE, Safari (WebKit)", "emulate": "iPhone SE", "theme": "light"}
@@ -192,7 +192,7 @@
     "id": "amelie",
     "platform": "web",
     "profile": "Night nurse, 34, reads French, browses in dark mode with one hand.",
-    "goal": "Understand the main offer and compare the options before deciding.",
+    "goal": "JOBS AND SERVICES ONLY: Open Jobs, browse job listings, open one job, try applying or posting a job. Then open Services, browse categories, open one service professional. Report every blocker and slow screen. Judge as a complete beginner Pakistani user, first time ever; report everything that feels wrong or confusing, even small things.",
     "locale": "fr-FR",
     "geo": [45.764, 4.8357],
     "device": {"name": "Pixel 7, Chrome (Chromium)", "emulate": "Pixel 7", "theme": "dark"}
@@ -201,7 +201,7 @@
     "id": "lena",
     "platform": "web",
     "profile": "Architect, 52, reads German, gets dizzy from moving pages, reduced motion on.",
-    "goal": "Read the main pages fully, legal pages included, and check that nothing moves on its own.",
+    "goal": "FOOD AND INFLUENCERS ONLY: Open Food, browse restaurants, open one restaurant and its menu. Then open Influencers marketplace, browse influencers, open one profile and one campaign. Report every blocker and slow screen. Judge as a complete beginner Pakistani user, first time ever; report everything that feels wrong or confusing, even small things.",
     "locale": "de-DE",
     "geo": [52.52, 13.405],
     "device": {"name": "iPhone 15 Pro Max, Safari (WebKit)", "emulate": "iPhone 15 Pro Max", "theme": "light", "reduce_motion": true}
@@ -210,7 +210,7 @@
     "id": "arjun",
     "platform": "web",
     "profile": "Student, 20, impatient, taps the first thing that looks clickable, increased contrast on.",
-    "goal": "FULL LOOP TEST of Haji Saab Bazaar, every part in order, report every blocker and slow screen: 1) Home: scroll fully, open a category, open Featured Shops. 2) Search for shoes, open a product, check photos, price, delivery fee. 3) Add to cart, open cart, change quantity, go to checkout and place a Cash on Delivery guest order with a test name, address and phone. 4) Sign up with the test email pattern, open Profile. 5) Create a shop, then add a product with a photo. 6) Post an ad using the category chooser. 7) Open Jobs, Services, Food and Influencers from Profile. 8) Open Privacy and Terms pages. 9) SHOP LINK ORDER: open the shop link https://haji-saab-bazaar.web.app/shop/haji-saab directly (Shopify-style storefront), browse that shop only, open a product, add to cart and place a Cash on Delivery order from the shop link without using the main marketplace. Finish as many steps as possible; a blocked step is a finding, note it and continue with the next step.",
+    "goal": "BUYER LOOP ONLY, finish fast: Home scroll, Search shoes, open a product, Add to Cart, open cart, checkout, place a Cash on Delivery guest order. Then open shop link https://haji-saab-bazaar.web.app/shop/haji-saab, open a product there, add to cart, place a COD order from the shop link. Report every blocker and slow screen. Judge as a complete beginner Pakistani user, first time ever; report everything that feels wrong or confusing, even small things.",
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
